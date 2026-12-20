@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Chronological sort per SKU, causal last-value and moving-average baselines computed without future leakage, and evaluated on chronological holdout (42 rows: 14 per SKU).","Evaluated 42 holdout rows (14/SKU); Last-Value MAE=4.381, MA-3 MAE=3.4524, MA-7 MAE=3.6395.",PASS,practice-data-2.csv (160 synthetic rows) evaluated in baseline_comparison.ipynb.
+T02,Missing or empty input,Reject empty input dataset with ValueError rather than producing invalid baseline metrics.,"Raised ValueError: ""Input dataset is empty.""",PASS,Empty DataFrame test in baseline_comparison.ipynb.
+T03,Constraint violation,Reject negative demand (units = -3) with ValueError before computing baseline evaluations.,"Raised ValueError: ""Constraint violation: negative units detected.""",PASS,"Synthetic negative-unit row test (SKU-01, 2026-01-01, units=-3)."

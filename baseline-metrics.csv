@@ -1,0 +1,4 @@
+baseline,holdout_rows,MAE,RMSE,MAPE_pct
+pred_last_value,42,4.381,5.3274,13.29
+pred_ma_3,42,3.4524,4.4493,10.46
+pred_ma_7,42,3.6395,4.4287,11.0

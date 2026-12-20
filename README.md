@@ -12,5 +12,8 @@ Evaluates strictly causal **Last-Value** and **Moving-Average (3-day and 7-day)*
 
 ## Setup & Reproduction
 ```bash
+first you have to install python extension *python -m install pip --upgrade pip setuptools wheels*
+then, first you have to python -m install pip --upgrade pip setuptools wheels
+create baseline_comparision.py
 pip install -r requirements.txt
-jupyter nbconvert --to notebook --execute baseline_comparison.ipynb --inplace
+jupyter nbconvert --to notebook --execute baseline_comparison.ipynb --inplace 

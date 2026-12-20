@@ -1,0 +1,5 @@
+field,example,meaning_or_unit
+date,2026-01-01,ISO date/time
+sku,SKU-01,Synthetic identifier; preserve as text
+units,21,Units; fictional practice value
+promotion,0,Promotion; fictional practice value
